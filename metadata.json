@@ -1,0 +1,6 @@
+{
+  "name": "NotebookLM Automation Deck & Infographic Creator",
+  "description": "Automate the generation of cohesive presentation slides and visual infographics from complex deep research documents using server-side Gemini intelligence and rich interactive editors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
